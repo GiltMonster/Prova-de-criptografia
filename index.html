@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Apresentação Pessoal</title>
+    <style>
+        body {
+            background: #fafbfc;
+            color: #222;
+            font-family: 'Inter', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 400px;
+            margin: 48px auto;
+            padding: 32px 24px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        h1 {
+            font-size: 1.7rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+            letter-spacing: -1px;
+        }
+        img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 50%;
+            margin-bottom: 18px;
+            border: 1px solid #eee;
+        }
+        .info {
+            width: 100%;
+        }
+        .info p {
+            margin: 14px 0;
+            font-size: 1rem;
+        }
+        a {
+            color: #2563eb;
+            text-decoration: none;
+            border-bottom: 1px dotted #2563eb;
+            transition: border-bottom 0.2s;
+        }
+        a:hover {
+            border-bottom: 1px solid #2563eb;
+        }
+        .hash, .signature {
+            font-size: 0.95rem;
+            background: #f6f8fa;
+            padding: 8px 10px;
+            border-radius: 6px;
+            margin-top: 6px;
+            word-break: break-all;
+            border: 1px solid #eee;
+        }
+        strong {
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lucas Santos Campos</h1>
+
+        <img src="./assets/hidden.bmp" alt="Imagem de apresentação pessoal">
+        
+        <div class="info">
+            <p>
+                <a href="./assets/LUCAS SANTOS CAMPOS_0xEE44C8A2_public.asc" download>Download da chave assimétrica</a>
+            </p>
+            <p>
+                <a href="./assets/curriculo.pdf" download>Download do currículo (PDF)</a>
+            </p>
+            <p>
+                <strong>Hash SHA-256 do currículo:</strong>
+                <div class="hash">
+                    8c1419c6f7aa18e9dbba1389f32b1c97eef99bf5dec0873984920635fed5e4c4
+                </div>
+            </p>
+            <p>
+                <strong>Assinatura digital do currículo:</strong>
+                <div class="signature">
+                    <a href="./assets/curriculo.pdf.sig" download>Download da assinatura digital</a>
+                </div>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
